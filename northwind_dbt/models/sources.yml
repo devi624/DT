@@ -1,0 +1,14 @@
+version: 2
+
+sources:
+  - name: bronze
+    schema: bronze
+    tables:
+      - name: categories
+      - name: suppliers
+      - name: products
+      - name: customers
+      - name: employees
+      - name: shippers
+      - name: orders
+      - name: order_details
